@@ -1,0 +1,27 @@
+{
+  "servers": [
+    {
+      "server": {
+        "name": "awslabs.document-loader-mcp-server",
+        "title": "AWS Labs Document Loader MCP Server",
+        "description": "Loads and reads documents via MCP.",
+        "version": "latest",
+        "packages": [
+          {
+            "registryType": "pypi",
+            "identifier": "awslabs.document-loader-mcp-server",
+            "transport": {
+              "type": "stdio"
+            },
+            "environmentVariables": [
+              {
+                "name": "FASTMCP_LOG_LEVEL",
+                "value": "ERROR"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
